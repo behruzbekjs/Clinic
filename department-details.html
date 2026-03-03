@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Department Details - Clinic Bootstrap Template</title>
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Vendor CSS Files -->
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/fontawesome-free/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet" />
+  </head>
+
+  <body class="department-details-page">
+    <header id="header" class="header fixed-top">
+      <div class="topbar d-flex align-items-center dark-background">
+        <div
+          class="container d-flex justify-content-center justify-content-md-between"
+        >
+          <div class="contact-info d-flex align-items-center">
+            <i class="bi bi-envelope d-flex align-items-center"
+              ><a href="mailto:contact@example.com">contact@example.com</a></i
+            >
+            <i class="bi bi-phone d-flex align-items-center ms-4"
+              ><span>+1 5589 55488 55</span></i
+            >
+          </div>
+          <div class="social-links d-none d-md-flex align-items-center">
+            <a href="#!" class="twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#!" class="facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#!" class="instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#!" class="linkedin"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- End Top Bar -->
+
+      <div class="branding d-flex align-items-cente">
+        <div
+          class="container position-relative d-flex align-items-center justify-content-between"
+        >
+          <a href="index.html" class="logo d-flex align-items-center">
+            <!-- Uncomment the line below if you also wish to use an image logo -->
+            <!-- <img src="assets/img/logo.webp" alt=""> -->
+            <h1 class="sitename">Clinic</h1>
+          </a>
+
+          <nav id="navmenu" class="navmenu">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="departments.html">Departments</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="doctors.html">Doctors</a></li>
+              <li class="dropdown">
+                <a href="#"
+                  ><span>More Pages</span>
+                  <i class="bi bi-chevron-down toggle-dropdown"></i
+                ></a>
+                <ul>
+                  <li>
+                    <a href="department-details.html" class="active"
+                      >Department Details</a
+                    >
+                  </li>
+                  <li><a href="service-details.html">Service Details</a></li>
+                  <li><a href="appointment.html">Appointment</a></li>
+                  <li><a href="testimonials.html">Testimonials</a></li>
+                  <li><a href="faq.html">Frequently Asked Questions</a></li>
+                  <li><a href="gallery.html">Gallery</a></li>
+                  <li><a href="terms.html">Terms</a></li>
+                  <li><a href="privacy.html">Privacy</a></li>
+                  <li><a href="404.html">404</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="#"
+                  ><span>Dropdown</span>
+                  <i class="bi bi-chevron-down toggle-dropdown"></i
+                ></a>
+                <ul>
+                  <li><a href="#">Dropdown 1</a></li>
+                  <li class="dropdown">
+                    <a href="#"
+                      ><span>Deep Dropdown</span>
+                      <i class="bi bi-chevron-down toggle-dropdown"></i
+                    ></a>
+                    <ul>
+                      <li><a href="#">Deep Dropdown 1</a></li>
+                      <li><a href="#">Deep Dropdown 2</a></li>
+                      <li><a href="#">Deep Dropdown 3</a></li>
+                      <li><a href="#">Deep Dropdown 4</a></li>
+                      <li><a href="#">Deep Dropdown 5</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="#">Dropdown 2</a></li>
+                  <li><a href="#">Dropdown 3</a></li>
+                  <li><a href="#">Dropdown 4</a></li>
+                </ul>
+              </li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Page Title -->
+      <div class="page-title">
+        <div class="heading">
+          <div class="container">
+            <div class="row d-flex justify-content-center text-center">
+              <div class="col-lg-8">
+                <h1 class="heading-title">Department Details</h1>
+                <p class="mb-0">
+                  Odio et unde deleniti. Deserunt numquam exercitationem.
+                  Officiis quo odio sint voluptas consequatur ut a odio
+                  voluptatem. Sit dolorum debitis veritatis natus dolores. Quasi
+                  ratione sint. Sit quaerat ipsum dolorem.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <nav class="breadcrumbs">
+          <div class="container">
+            <ol>
+              <li><a href="index.html">Home</a></li>
+              <li class="current">Department Details</li>
+            </ol>
+          </div>
+        </nav>
+      </div>
+      <!-- End Page Title -->
+
+      <!-- Department Details Section -->
+      <section id="department-details" class="department-details section">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="row">
+            <div class="col-xl-6 col-lg-7">
+              <div
+                class="department-hero"
+                data-aos="fade-right"
+                data-aos-delay="200"
+              >
+                <div class="badge-wrap">
+                  <span class="specialty-badge">Neurology</span>
+                </div>
+                <h1 class="department-title">Advanced Neurological Care</h1>
+                <p class="department-intro">
+                  Vestibulum ante ipsum primis in faucibus orci luctus et
+                  ultrices posuere cubilia curae. Donec velit neque, auctor sit
+                  amet aliquam vel, ullamcorper sit amet ligula.
+                </p>
+
+                <div class="key-highlights">
+                  <div class="highlight-item">
+                    <span class="highlight-number">24/7</span>
+                    <span class="highlight-text">Emergency Neurology</span>
+                  </div>
+                  <div class="highlight-item">
+                    <span class="highlight-number">15+</span>
+                    <span class="highlight-text">Specialist Neurologists</span>
+                  </div>
+                  <div class="highlight-item">
+                    <span class="highlight-number">95%</span>
+                    <span class="highlight-text">Patient Satisfaction</span>
+                  </div>
+                </div>
+
+                <div class="action-group">
+                  <a href="appointment.html" class="btn-primary"
+                    >Schedule Consultation</a
+                  >
+                  <a href="services.html" class="btn-secondary">
+                    <span>View All Services</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-6 col-lg-5">
+              <div
+                class="department-visual"
+                data-aos="fade-left"
+                data-aos-delay="300"
+              >
+                <div class="image-container">
+                  <img
+                    src="assets/img/health/neurology-2.webp"
+                    alt="Neurology Department"
+                    class="img-fluid primary-image"
+                  />
+                  <div
+                    class="floating-card"
+                    data-aos="zoom-in"
+                    data-aos-delay="500"
+                  >
+                    <div class="card-icon">
+                      <i class="bi bi-brain"></i>
+                    </div>
+                    <div class="card-content">
+                      <h4>Brain Health Experts</h4>
+                      <p>Comprehensive neurological assessment and treatment</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="services-overview"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <div class="row justify-content-center">
+              <div class="col-lg-8">
+                <div class="overview-header">
+                  <h3>Our Neurological Services</h3>
+                  <p>
+                    Curabitur arcu erat, accumsan id imperdiet et, porttitor at
+                    sem. Mauris blandit aliquet elit, eget tincidunt nibh
+                    pulvinar a.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row gy-4 services-grid">
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="500"
+              >
+                <div class="service-item">
+                  <div class="service-icon">
+                    <i class="bi bi-lightning-charge"></i>
+                  </div>
+                  <h4>Epilepsy Treatment</h4>
+                  <p>
+                    Nulla porttitor accumsan tincidunt. Cras ultricies ligula
+                    sed magna dictum porta.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="550"
+              >
+                <div class="service-item">
+                  <div class="service-icon">
+                    <i class="bi bi-search"></i>
+                  </div>
+                  <h4>Diagnostic Imaging</h4>
+                  <p>
+                    Pellentesque habitant morbi tristique senectus et netus et
+                    malesuada fames ac turpis.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="600"
+              >
+                <div class="service-item">
+                  <div class="service-icon">
+                    <i class="bi bi-heart-pulse"></i>
+                  </div>
+                  <h4>Stroke Prevention</h4>
+                  <p>
+                    Donec sollicitudin molestie malesuada. Proin eget tortor
+                    risus cras ultricies ligula.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="650"
+              >
+                <div class="service-item">
+                  <div class="service-icon">
+                    <i class="bi bi-person-gear"></i>
+                  </div>
+                  <h4>Movement Disorders</h4>
+                  <p>
+                    Vestibulum ac diam sit amet quam vehicula elementum sed sit
+                    amet dui.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="700"
+              >
+                <div class="service-item">
+                  <div class="service-icon">
+                    <i class="bi bi-moon"></i>
+                  </div>
+                  <h4>Sleep Disorders</h4>
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit sed
+                    do eiusmod tempor.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="col-lg-4 col-md-6"
+                data-aos="fade-up"
+                data-aos-delay="750"
+              >
+                <div class="service-item">
+                  <div class="service-icon">
+                    <i class="bi bi-shield-check"></i>
+                  </div>
+                  <h4>Memory Care</h4>
+                  <p>
+                    Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a
+                    vestibulum ac diam.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="expert-care-section"
+            data-aos="fade-up"
+            data-aos-delay="800"
+          >
+            <div class="row align-items-center">
+              <div class="col-lg-5" data-aos="fade-right" data-aos-delay="900">
+                <div class="expert-image">
+                  <img
+                    src="assets/img/health/neurology-4.webp"
+                    alt="Neurological Expert"
+                    class="img-fluid"
+                  />
+                </div>
+              </div>
+
+              <div class="col-lg-7" data-aos="fade-left" data-aos-delay="900">
+                <div class="expert-content">
+                  <h3>Leading Neurological Expertise</h3>
+                  <p class="lead">
+                    Vivamus magna justo, lacinia eget consectetur sed, convallis
+                    at tellus. Sed porttitor lectus nibh donec rutrum congue leo
+                    eget malesuada.
+                  </p>
+
+                  <div class="expertise-list">
+                    <div class="expertise-item">
+                      <i class="bi bi-check2"></i>
+                      <span
+                        >Board-certified neurologists and neurosurgeons</span
+                      >
+                    </div>
+                    <div class="expertise-item">
+                      <i class="bi bi-check2"></i>
+                      <span
+                        >State-of-the-art diagnostic equipment and
+                        facilities</span
+                      >
+                    </div>
+                    <div class="expertise-item">
+                      <i class="bi bi-check2"></i>
+                      <span
+                        >Comprehensive care from diagnosis to
+                        rehabilitation</span
+                      >
+                    </div>
+                    <div class="expertise-item">
+                      <i class="bi bi-check2"></i>
+                      <span
+                        >Personalized treatment plans for every patient</span
+                      >
+                    </div>
+                  </div>
+
+                  <div class="contact-info">
+                    <div class="contact-item">
+                      <i class="bi bi-telephone"></i>
+                      <div>
+                        <span class="contact-label">Emergency Neurology</span>
+                        <span class="contact-value">+1 (555) 234-5678</span>
+                      </div>
+                    </div>
+                    <div class="contact-item">
+                      <i class="bi bi-calendar-check"></i>
+                      <div>
+                        <span class="contact-label">Appointments</span>
+                        <span class="contact-value"
+                          >Mon - Fri, 8:00 AM - 6:00 PM</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- /Department Details Section -->
+    </main>
+
+    <footer id="footer" class="footer-16 footer position-relative">
+      <div class="container">
+        <div class="footer-main" data-aos="fade-up" data-aos-delay="100">
+          <div class="row align-items-start">
+            <div class="col-lg-5">
+              <div class="brand-section">
+                <a
+                  href="index.html"
+                  class="logo d-flex align-items-center mb-4"
+                >
+                  <span class="sitename">Clinic</span>
+                </a>
+                <p class="brand-description">
+                  Crafting exceptional digital experiences through thoughtful
+                  design and innovative solutions that elevate your brand
+                  presence.
+                </p>
+
+                <div class="contact-info mt-5">
+                  <div class="contact-item">
+                    <i class="bi bi-geo-alt"></i>
+                    <span
+                      >123 Creative Boulevard, Design District, NY 10012</span
+                    >
+                  </div>
+                  <div class="contact-item">
+                    <i class="bi bi-telephone"></i>
+                    <span>+1 (555) 987-6543</span>
+                  </div>
+                  <div class="contact-item">
+                    <i class="bi bi-envelope"></i>
+                    <span>hello@designstudio.com</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="footer-nav-wrapper">
+                <div class="row">
+                  <div class="col-6 col-lg-3">
+                    <div class="nav-column">
+                      <h6>Studio</h6>
+                      <nav class="footer-nav">
+                        <a href="#!">Our Story</a>
+                        <a href="#!">Design Process</a>
+                        <a href="#!">Portfolio</a>
+                        <a href="#!">Case Studies</a>
+                        <a href="#!">Awards</a>
+                      </nav>
+                    </div>
+                  </div>
+
+                  <div class="col-6 col-lg-3">
+                    <div class="nav-column">
+                      <h6>Services</h6>
+                      <nav class="footer-nav">
+                        <a href="#!">Brand Identity</a>
+                        <a href="#!">Web Design</a>
+                        <a href="#!">Mobile Apps</a>
+                        <a href="#!">Digital Strategy</a>
+                        <a href="#!">Consultation</a>
+                      </nav>
+                    </div>
+                  </div>
+
+                  <div class="col-6 col-lg-3">
+                    <div class="nav-column">
+                      <h6>Resources</h6>
+                      <nav class="footer-nav">
+                        <a href="#!">Design Blog</a>
+                        <a href="#!">Style Guide</a>
+                        <a href="#!">Free Assets</a>
+                        <a href="#!">Tutorials</a>
+                        <a href="#!">Inspiration</a>
+                      </nav>
+                    </div>
+                  </div>
+
+                  <div class="col-6 col-lg-3">
+                    <div class="nav-column">
+                      <h6>Connect</h6>
+                      <nav class="footer-nav">
+                        <a href="#!">Start Project</a>
+                        <a href="#!">Schedule Call</a>
+                        <a href="#!">Join Newsletter</a>
+                        <a href="#!">Follow Updates</a>
+                        <a href="#!">Partnership</a>
+                      </nav>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="bottom-content" data-aos="fade-up" data-aos-delay="300">
+            <div class="row align-items-center">
+              <div class="col-lg-6">
+                <div class="copyright">
+                  <p>
+                    © <span class="sitename">Clinic</span>. All rights reserved.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-lg-6">
+                <div class="legal-links">
+                  <a href="#!">Privacy Policy</a>
+                  <a href="#!">Terms of Service</a>
+                  <a href="#!">Cookie Policy</a>
+                  <div class="credits">
+                    Designed by
+                    <a href="https://github.com/behruzbekjs">Behruzbek</a>.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a
+      href="#!"
+      id="scroll-top"
+      class="scroll-top d-flex align-items-center justify-content-center"
+      ><i class="bi bi-arrow-up-short"></i
+    ></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Doctors - Clinic Bootstrap Template</title>
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Vendor CSS Files -->
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/fontawesome-free/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet" />
+  </head>
+
+  <body class="doctors-page">
+    <header id="header" class="header fixed-top">
+      <div class="topbar d-flex align-items-center dark-background">
+        <div
+          class="container d-flex justify-content-center justify-content-md-between"
+        >
+          <div class="contact-info d-flex align-items-center">
+            <i class="bi bi-envelope d-flex align-items-center"
+              ><a href="mailto:contact@example.com">contact@example.com</a></i
+            >
+            <i class="bi bi-phone d-flex align-items-center ms-4"
+              ><span>+1 5589 55488 55</span></i
+            >
+          </div>
+          <div class="social-links d-none d-md-flex align-items-center">
+            <a href="#!" class="twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#!" class="facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#!" class="instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#!" class="linkedin"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- End Top Bar -->
+
+      <div class="branding d-flex align-items-cente">
+        <div
+          class="container position-relative d-flex align-items-center justify-content-between"
+        >
+          <a href="index.html" class="logo d-flex align-items-center">
+            <!-- Uncomment the line below if you also wish to use an image logo -->
+            <!-- <img src="assets/img/logo.webp" alt=""> -->
+            <h1 class="sitename">Clinic</h1>
+          </a>
+
+          <nav id="navmenu" class="navmenu">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="departments.html">Departments</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="doctors.html" class="active">Doctors</a></li>
+              <li class="dropdown">
+                <a href="#"
+                  ><span>More Pages</span>
+                  <i class="bi bi-chevron-down toggle-dropdown"></i
+                ></a>
+                <ul>
+                  <li>
+                    <a href="department-details.html">Department Details</a>
+                  </li>
+                  <li><a href="service-details.html">Service Details</a></li>
+                  <li><a href="appointment.html">Appointment</a></li>
+                  <li><a href="testimonials.html">Testimonials</a></li>
+                  <li><a href="faq.html">Frequently Asked Questions</a></li>
+                  <li><a href="gallery.html">Gallery</a></li>
+                  <li><a href="terms.html">Terms</a></li>
+                  <li><a href="privacy.html">Privacy</a></li>
+                  <li><a href="404.html">404</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="#"
+                  ><span>Dropdown</span>
+                  <i class="bi bi-chevron-down toggle-dropdown"></i
+                ></a>
+                <ul>
+                  <li><a href="#">Dropdown 1</a></li>
+                  <li class="dropdown">
+                    <a href="#"
+                      ><span>Deep Dropdown</span>
+                      <i class="bi bi-chevron-down toggle-dropdown"></i
+                    ></a>
+                    <ul>
+                      <li><a href="#">Deep Dropdown 1</a></li>
+                      <li><a href="#">Deep Dropdown 2</a></li>
+                      <li><a href="#">Deep Dropdown 3</a></li>
+                      <li><a href="#">Deep Dropdown 4</a></li>
+                      <li><a href="#">Deep Dropdown 5</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="#">Dropdown 2</a></li>
+                  <li><a href="#">Dropdown 3</a></li>
+                  <li><a href="#">Dropdown 4</a></li>
+                </ul>
+              </li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Page Title -->
+      <div class="page-title">
+        <div class="heading">
+          <div class="container">
+            <div class="row d-flex justify-content-center text-center">
+              <div class="col-lg-8">
+                <h1 class="heading-title">Doctors</h1>
+                <p class="mb-0">
+                  Odio et unde deleniti. Deserunt numquam exercitationem.
+                  Officiis quo odio sint voluptas consequatur ut a odio
+                  voluptatem. Sit dolorum debitis veritatis natus dolores. Quasi
+                  ratione sint. Sit quaerat ipsum dolorem.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <nav class="breadcrumbs">
+          <div class="container">
+            <ol>
+              <li><a href="index.html">Home</a></li>
+              <li class="current">Doctors</li>
+            </ol>
+          </div>
+        </nav>
+      </div>
+      <!-- End Page Title -->
+
+      <!-- Doctors Section -->
+      <section id="doctors" class="doctors section">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="row gy-4">
+            <div
+              class="col-lg-3 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="doctor-card">
+                <div class="doctor-image">
+                  <img
+                    src="assets/img/health/staff-1.webp"
+                    alt="Dr. Marcus Johnson"
+                    class="img-fluid"
+                  />
+                  <div class="doctor-overlay">
+                    <div class="social-links">
+                      <a href="#!"><i class="bi bi-linkedin"></i></a>
+                      <a href="#!"><i class="bi bi-envelope"></i></a>
+                      <a href="#!"><i class="bi bi-phone"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="doctor-content">
+                  <h4>Dr. Marcus Johnson</h4>
+                  <span class="specialty">Cardiologist</span>
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua.
+                  </p>
+                  <div class="doctor-meta">
+                    <div class="experience">
+                      <i class="bi bi-award"></i>
+                      <span>15+ Years Experience</span>
+                    </div>
+                    <div class="department">
+                      <i class="bi bi-building"></i>
+                      <span>Cardiology Dept.</span>
+                    </div>
+                  </div>
+                  <a href="appointment.html" class="btn-appointment"
+                    >Book Appointment</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- End Doctor Card -->
+
+            <div
+              class="col-lg-3 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div class="doctor-card">
+                <div class="doctor-image">
+                  <img
+                    src="assets/img/health/staff-2.webp"
+                    alt="Dr. Sarah Williams"
+                    class="img-fluid"
+                  />
+                  <div class="doctor-overlay">
+                    <div class="social-links">
+                      <a href="#!"><i class="bi bi-linkedin"></i></a>
+                      <a href="#!"><i class="bi bi-envelope"></i></a>
+                      <a href="#!"><i class="bi bi-phone"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="doctor-content">
+                  <h4>Dr. Sarah Williams</h4>
+                  <span class="specialty">Neurologist</span>
+                  <p>
+                    Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                    laboris nisi ut aliquip ex ea commodo consequat.
+                  </p>
+                  <div class="doctor-meta">
+                    <div class="experience">
+                      <i class="bi bi-award"></i>
+                      <span>12+ Years Experience</span>
+                    </div>
+                    <div class="department">
+                      <i class="bi bi-building"></i>
+                      <span>Neurology Dept.</span>
+                    </div>
+                  </div>
+                  <a href="appointment.html" class="btn-appointment"
+                    >Book Appointment</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- End Doctor Card -->
+
+            <div
+              class="col-lg-3 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
+              <div class="doctor-card">
+                <div class="doctor-image">
+                  <img
+                    src="assets/img/health/staff-3.webp"
+                    alt="Dr. Michael Chen"
+                    class="img-fluid"
+                  />
+                  <div class="doctor-overlay">
+                    <div class="social-links">
+                      <a href="#!"><i class="bi bi-linkedin"></i></a>
+                      <a href="#!"><i class="bi bi-envelope"></i></a>
+                      <a href="#!"><i class="bi bi-phone"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="doctor-content">
+                  <h4>Dr. Michael Chen</h4>
+                  <span class="specialty">Orthopedic Surgeon</span>
+                  <p>
+                    Duis aute irure dolor in reprehenderit in voluptate velit
+                    esse cillum dolore eu fugiat nulla pariatur.
+                  </p>
+                  <div class="doctor-meta">
+                    <div class="experience">
+                      <i class="bi bi-award"></i>
+                      <span>18+ Years Experience</span>
+                    </div>
+                    <div class="department">
+                      <i class="bi bi-building"></i>
+                      <span>Orthopedics Dept.</span>
+                    </div>
+                  </div>
+                  <a href="appointment.html" class="btn-appointment"
+                    >Book Appointment</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- End Doctor Card -->
+
+            <div
+              class="col-lg-3 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="400"
+            >
+              <div class="doctor-card">
+                <div class="doctor-image">
+                  <img
+                    src="assets/img/health/staff-4.webp"
+                    alt="Dr. Emily Rodriguez"
+                    class="img-fluid"
+                  />
+                  <div class="doctor-overlay">
+                    <div class="social-links">
+                      <a href="#!"><i class="bi bi-linkedin"></i></a>
+                      <a href="#!"><i class="bi bi-envelope"></i></a>
+                      <a href="#!"><i class="bi bi-phone"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="doctor-content">
+                  <h4>Dr. Emily Rodriguez</h4>
+                  <span class="specialty">Pediatrician</span>
+                  <p>
+                    Excepteur sint occaecat cupidatat non proident, sunt in
+                    culpa qui officia deserunt mollit anim id est laborum.
+                  </p>
+                  <div class="doctor-meta">
+                    <div class="experience">
+                      <i class="bi bi-award"></i>
+                      <span>10+ Years Experience</span>
+                    </div>
+                    <div class="department">
+                      <i class="bi bi-building"></i>
+                      <span>Pediatrics Dept.</span>
+                    </div>
+                  </div>
+                  <a href="appointment.html" class="btn-appointment"
+                    >Book Appointment</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- End Doctor Card -->
+
+            <div
+              class="col-lg-3 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="500"
+            >
+              <div class="doctor-card">
+                <div class="doctor-image">
+                  <img
+                    src="assets/img/health/staff-5.webp"
+                    alt="Dr. David Thompson"
+                    class="img-fluid"
+                  />
+                  <div class="doctor-overlay">
+                    <div class="social-links">
+                      <a href="#!"><i class="bi bi-linkedin"></i></a>
+                      <a href="#!"><i class="bi bi-envelope"></i></a>
+                      <a href="#!"><i class="bi bi-phone"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="doctor-content">
+                  <h4>Dr. David Thompson</h4>
+                  <span class="specialty">Dermatologist</span>
+                  <p>
+                    Sed ut perspiciatis unde omnis iste natus error sit
+                    voluptatem accusantium doloremque laudantium.
+                  </p>
+                  <div class="doctor-meta">
+                    <div class="experience">
+                      <i class="bi bi-award"></i>
+                      <span>14+ Years Experience</span>
+                    </div>
+                    <div class="department">
+                      <i class="bi bi-building"></i>
+                      <span>Dermatology Dept.</span>
+                    </div>
+                  </div>
+                  <a href="appointment.html" class="btn-appointment"
+                    >Book Appointment</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- End Doctor Card -->
+
+            <div
+              class="col-lg-3 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="doctor-card">
+                <div class="doctor-image">
+                  <img
+                    src="assets/img/health/staff-6.webp"
+                    alt="Dr. Lisa Anderson"
+                    class="img-fluid"
+                  />
+                  <div class="doctor-overlay">
+                    <div class="social-links">
+                      <a href="#!"><i class="bi bi-linkedin"></i></a>
+                      <a href="#!"><i class="bi bi-envelope"></i></a>
+                      <a href="#!"><i class="bi bi-phone"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="doctor-content">
+                  <h4>Dr. Lisa Anderson</h4>
+                  <span class="specialty">Oncologist</span>
+                  <p>
+                    Totam rem aperiam, eaque ipsa quae ab illo inventore
+                    veritatis et quasi architecto beatae vitae dicta sunt.
+                  </p>
+                  <div class="doctor-meta">
+                    <div class="experience">
+                      <i class="bi bi-award"></i>
+                      <span>16+ Years Experience</span>
+                    </div>
+                    <div class="department">
+                      <i class="bi bi-building"></i>
+                      <span>Oncology Dept.</span>
+                    </div>
+                  </div>
+                  <a href="appointment.html" class="btn-appointment"
+                    >Book Appointment</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- End Doctor Card -->
+
+            <div
+              class="col-lg-3 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div class="doctor-card">
+                <div class="doctor-image">
+                  <img
+                    src="assets/img/health/staff-7.webp"
+                    alt="Dr. Robert Martinez"
+                    class="img-fluid"
+                  />
+                  <div class="doctor-overlay">
+                    <div class="social-links">
+                      <a href="#!"><i class="bi bi-linkedin"></i></a>
+                      <a href="#!"><i class="bi bi-envelope"></i></a>
+                      <a href="#!"><i class="bi bi-phone"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="doctor-content">
+                  <h4>Dr. Robert Martinez</h4>
+                  <span class="specialty">Emergency Medicine</span>
+                  <p>
+                    Explicabo enim ipsam voluptatem quia voluptas sit aspernatur
+                    aut odit aut fugit, sed quia consequuntur.
+                  </p>
+                  <div class="doctor-meta">
+                    <div class="experience">
+                      <i class="bi bi-award"></i>
+                      <span>11+ Years Experience</span>
+                    </div>
+                    <div class="department">
+                      <i class="bi bi-building"></i>
+                      <span>Emergency Dept.</span>
+                    </div>
+                  </div>
+                  <a href="appointment.html" class="btn-appointment"
+                    >Book Appointment</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- End Doctor Card -->
+
+            <div
+              class="col-lg-3 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
+              <div class="doctor-card">
+                <div class="doctor-image">
+                  <img
+                    src="assets/img/health/staff-8.webp"
+                    alt="Dr. Jennifer Lee"
+                    class="img-fluid"
+                  />
+                  <div class="doctor-overlay">
+                    <div class="social-links">
+                      <a href="#!"><i class="bi bi-linkedin"></i></a>
+                      <a href="#!"><i class="bi bi-envelope"></i></a>
+                      <a href="#!"><i class="bi bi-phone"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="doctor-content">
+                  <h4>Dr. Jennifer Lee</h4>
+                  <span class="specialty">Radiologist</span>
+                  <p>
+                    Magni dolores eos qui ratione voluptatem sequi nesciunt
+                    neque porro quisquam est qui dolorem.
+                  </p>
+                  <div class="doctor-meta">
+                    <div class="experience">
+                      <i class="bi bi-award"></i>
+                      <span>13+ Years Experience</span>
+                    </div>
+                    <div class="department">
+                      <i class="bi bi-building"></i>
+                      <span>Radiology Dept.</span>
+                    </div>
+                  </div>
+                  <a href="appointment.html" class="btn-appointment"
+                    >Book Appointment</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- End Doctor Card -->
+          </div>
+        </div>
+      </section>
+      <!-- /Doctors Section -->
+    </main>
+
+    <footer id="footer" class="footer-16 footer position-relative">
+      <div class="container">
+        <div class="footer-main" data-aos="fade-up" data-aos-delay="100">
+          <div class="row align-items-start">
+            <div class="col-lg-5">
+              <div class="brand-section">
+                <a
+                  href="index.html"
+                  class="logo d-flex align-items-center mb-4"
+                >
+                  <span class="sitename">Clinic</span>
+                </a>
+                <p class="brand-description">
+                  Crafting exceptional digital experiences through thoughtful
+                  design and innovative solutions that elevate your brand
+                  presence.
+                </p>
+
+                <div class="contact-info mt-5">
+                  <div class="contact-item">
+                    <i class="bi bi-geo-alt"></i>
+                    <span
+                      >123 Creative Boulevard, Design District, NY 10012</span
+                    >
+                  </div>
+                  <div class="contact-item">
+                    <i class="bi bi-telephone"></i>
+                    <span>+1 (555) 987-6543</span>
+                  </div>
+                  <div class="contact-item">
+                    <i class="bi bi-envelope"></i>
+                    <span>hello@designstudio.com</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="footer-nav-wrapper">
+                <div class="row">
+                  <div class="col-6 col-lg-3">
+                    <div class="nav-column">
+                      <h6>Studio</h6>
+                      <nav class="footer-nav">
+                        <a href="#!">Our Story</a>
+                        <a href="#!">Design Process</a>
+                        <a href="#!">Portfolio</a>
+                        <a href="#!">Case Studies</a>
+                        <a href="#!">Awards</a>
+                      </nav>
+                    </div>
+                  </div>
+
+                  <div class="col-6 col-lg-3">
+                    <div class="nav-column">
+                      <h6>Services</h6>
+                      <nav class="footer-nav">
+                        <a href="#!">Brand Identity</a>
+                        <a href="#!">Web Design</a>
+                        <a href="#!">Mobile Apps</a>
+                        <a href="#!">Digital Strategy</a>
+                        <a href="#!">Consultation</a>
+                      </nav>
+                    </div>
+                  </div>
+
+                  <div class="col-6 col-lg-3">
+                    <div class="nav-column">
+                      <h6>Resources</h6>
+                      <nav class="footer-nav">
+                        <a href="#!">Design Blog</a>
+                        <a href="#!">Style Guide</a>
+                        <a href="#!">Free Assets</a>
+                        <a href="#!">Tutorials</a>
+                        <a href="#!">Inspiration</a>
+                      </nav>
+                    </div>
+                  </div>
+
+                  <div class="col-6 col-lg-3">
+                    <div class="nav-column">
+                      <h6>Connect</h6>
+                      <nav class="footer-nav">
+                        <a href="#!">Start Project</a>
+                        <a href="#!">Schedule Call</a>
+                        <a href="#!">Join Newsletter</a>
+                        <a href="#!">Follow Updates</a>
+                        <a href="#!">Partnership</a>
+                      </nav>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="bottom-content" data-aos="fade-up" data-aos-delay="300">
+            <div class="row align-items-center">
+              <div class="col-lg-6">
+                <div class="copyright">
+                  <p>
+                    © <span class="sitename">Clinic</span>. All rights reserved.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-lg-6">
+                <div class="legal-links">
+                  <a href="#!">Privacy Policy</a>
+                  <a href="#!">Terms of Service</a>
+                  <a href="#!">Cookie Policy</a>
+                  <div class="credits">
+                    Designed by
+                    <a href="https://github.com/behruzbekjs">Behruzbek</a>.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a
+      href="#!"
+      id="scroll-top"
+      class="scroll-top d-flex align-items-center justify-content-center"
+      ><i class="bi bi-arrow-up-short"></i
+    ></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
